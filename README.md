@@ -1,4 +1,4 @@
-# AI vs Expectation — Reality Score Engine
+# Contradictor AI — Reality Score Engine
 
 > Stop lying to yourself. Get a data-driven Reality Score for your life goals — backed by 50+ verified Indian statistics.
 
