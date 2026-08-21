@@ -1,6 +1,6 @@
 # Contradictor AI — Reality Score Engine
 
-> Stop lying to yourself. Get a data-driven Reality Score for your life goals — backed by 50+ verified Indian statistics.
+> Stop lying to yourself. Get a data-driven Reality Score for your life goals — backed by 24000+ verified Indian statistics.
 
 ![Tech Stack](https://img.shields.io/badge/BERT-NLP-blue) ![XGBoost](https://img.shields.io/badge/XGBoost-Gap%20Engine-orange) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green) ![React](https://img.shields.io/badge/React-Frontend-61dafb) ![Gemini](https://img.shields.io/badge/Gemini-LLM-red)
 
@@ -94,8 +94,8 @@ ai-reality-engine/
 │   ├── gap_engine.py  # XGBoost + SHAP
 │   └── train_bert.py  # Training script (Colab)
 ├── data/
-│   ├── stats.json     # 50+ verified statistics
-│   ├── training_data.csv # 100 labeled goals
+│   ├── stats.json     # 24000+ verified statistics
+│   ├── training_data.csv # 2000 labeled goals
 │   └── seed_db.py
 ├── frontend/          # React 18 + Vite
 │   └── src/
@@ -109,17 +109,21 @@ ai-reality-engine/
 ```
 
 ---
-
 ## API Endpoints
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/health` | Health check |
-| POST | `/analyze` | Classify goal → domain + session_id |
-| POST | `/score` | Reality Score + SHAP values |
-| POST | `/explain` | Fetch SHAP for existing session |
-| POST | `/feedback` | Brutal or Kind LLM feedback |
-| POST | `/plan` | 6-step action plan |
+| Method | Endpoint                     | Description                                                                           |
+| ------ | ---------------------------- | ------------------------------------------------------------------------------------- |
+| `GET`  | `/health`                    | Checks whether the backend service is running                                         |
+| `POST` | `/analyze`                   | Accepts a user's goal, classifies its domain, and starts the reality analysis/session |
+| `POST` | `/score`                     | Generates the Reality Score and supporting analysis for the goal                      |
+| `POST` | `/explain`                   | Returns the explanation and contributing factors behind the analysis                  |
+| `POST` | `/feedback`                  | Generates **Brutal** or **Kind** feedback based on the analysis                       |
+| `POST` | `/plan`                      | Generates the user's Reality Path and recommended action plan                         |
+| `POST` | `/stress-test`               | Runs the Decision Stress Test against the user's goal and assumptions                 |
+| `POST` | `/scenario`                  | Evaluates alternative scenarios by changing relevant goal conditions                  |
+| `POST` | `/chat/open`                 | Opens or initializes a Contradictor AI conversation                                   |
+| `POST` | `/chat/greet`                | Generates the initial personalized Contradictor AI greeting                           |
+| `POST` | `/chat/message`              | Sends a user message to Contradictor AI and returns a contextual response             |
+| `GET`  | `/chat/history/{session_id}` | Retrieves the conversation history for an analysis session                            |
 
 ---
 
@@ -162,4 +166,4 @@ pytest tests/ -v
 
 ---
 
-*Built as part of a college AI/ML project. All statistics are sourced from verified Indian government reports, SEBI, NSE, UPSC, and academic publications.*
+*Built as part of a ML Empowerment 2.0 Hackathon. All statistics are sourced from verified Indian government reports, SEBI, NSE, UPSC, and academic publications.*
